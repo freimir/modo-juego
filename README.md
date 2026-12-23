@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.6.apk">
-    <strong>⬇️ Descargar APK directo (v1.0.6)</strong>
+  <a href="https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.7.apk">
+    <strong>⬇️ Descargar APK directo (v1.0.7)</strong>
   </a>
 </p>
 
@@ -24,12 +24,22 @@
 
 ---
 
-## 📥 Descarga directa (v1.0.6)
+## ✨ Novedades en v1.0.7
 
-- **Descarga directa del APK:** [ModoJuego-v1.0.6.apk](https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.6.apk)
+- **Overlay flotante de FPS y métricas 100% personalizable:** 3 estilos (*Minimal*, *Compact*, *Expanded*), vista previa en vivo, escala, opacidad, borde neón esmeralda, módulos independientes (FPS, CPU, RAM, Temperatura, Red y Ping), arrastrable y con doble toque para ocultar/mostrar.
+- **Acceso rápido en la cortina (Quick Settings Tile):** configurable desde la app para activar o revertir Modo Juego con un toque.
+- **Priorización reforzada:** `cmd game mode performance` / `standard` (Android 12+) y toggle opcional de **No Molestar al jugar**, 100% reversibles.
+- **Notificaciones automáticas de actualizaciones:** verificación periódica cada 12 horas vía WorkManager sin servidores externos.
+- **Diseño OLED mejorado:** negro profundo (`#050507`), tarjetas con bordes esmeralda sutiles, botón **Reintentar conexión** para Shizuku y sección de **Términos y Condiciones**.
+
+---
+
+## 📥 Descarga directa (v1.0.7)
+
+- **Descarga directa del APK:** [ModoJuego-v1.0.7.apk](https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.7.apk)
 - **Página de Releases:** https://github.com/freimir/modo-juego/releases/latest
-- **Versión:** `v1.0.6` (`versionCode = 2`)
-- **SHA-256:** `B959AD12F3DA4814E32E9D75643E1D3E8DBA7EDEA63922A001B5CE16376CED49`
+- **Versión:** `v1.0.7` (`versionCode = 3`)
+- **SHA-256:** `56445D27B4C85295F1E8BB316E230D73FE03A986BDE8FCB8A21F7276BB6B234E`
 
 ---
 
