@@ -43,7 +43,7 @@
 
 ---
 
-## 📸 Capturas
+## 📸 Capturas (v1.0.7)
 
 <p align="center">
   <img src="assets/1.png" alt="Captura 1" width="22%" />
