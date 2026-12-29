@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.7.apk">
-    <strong>⬇️ Descargar APK directo (v1.0.7)</strong>
+  <a href="https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.9.apk">
+    <strong>⬇️ Descargar APK directo (v1.0.9)</strong>
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## ✨ Novedades en v1.0.7
+## ✨ Novedades en v1.0.9
 
 - **Overlay flotante de FPS y métricas 100% personalizable:** 3 estilos (*Minimal*, *Compact*, *Expanded*), vista previa en vivo, escala, opacidad, borde neón esmeralda, módulos independientes (FPS, CPU, RAM, Temperatura, Red y Ping), arrastrable y con doble toque para ocultar/mostrar.
 - **Acceso rápido en la cortina (Quick Settings Tile):** configurable desde la app para activar o revertir Modo Juego con un toque.
@@ -34,11 +34,11 @@
 
 ---
 
-## 📥 Descarga directa (v1.0.7)
+## 📥 Descarga directa (v1.0.9)
 
-- **Descarga directa del APK:** [ModoJuego-v1.0.7.apk](https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.7.apk)
+- **Descarga directa del APK:** [ModoJuego-v1.0.9.apk](https://github.com/freimir/modo-juego/releases/latest/download/ModoJuego-v1.0.9.apk)
 - **Página de Releases:** https://github.com/freimir/modo-juego/releases/latest
-- **Versión:** `v1.0.7` (`versionCode = 3`)
+- **Versión:** `v1.0.9` (`versionCode = 5`)
 - **SHA-256:** `56445D27B4C85295F1E8BB316E230D73FE03A986BDE8FCB8A21F7276BB6B234E`
 
 ---
@@ -91,3 +91,4 @@ Si esta herramienta te resulta útil, puedes apoyar el proyecto:
 ## © Aviso legal
 
 © 2026 Freimir Daniel Rojas Gonzalez (Frexdan). Todos los derechos reservados. El código fuente de esta aplicación es privado. No se autoriza la copia, modificación ni redistribución de este APK o de sus gráficos sin autorización expresa.
+
